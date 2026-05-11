@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "base_download_url": "{{BASE_DOWNLOAD_URL}}",
+  "apps": {
+    "alta_trabajadores_it": {
+      "display_name": "Alta Trabajadores IT",
+      "latest_version": "0.1.0",
+      "installer_filename": "AltaTrabajadoresIT_Setup.exe",
+      "installer_url": "{{BASE_DOWNLOAD_URL}}/AltaTrabajadoresIT_Setup.exe",
+      "sha256": "5F2923FF6D82F3B8CD3ABF000BC9F850E1A550674C47C69BD9335FDDAA0740D3",
+      "mandatory": false,
+      "release_notes": "Version inicial del instalador.",
+      "silent_args": "/SP- /VERYSILENT /NORESTART",
+      "minimum_supported_version": null
+    },
+    "quartix_seguimiento": {
+      "display_name": "Quartix Seguimiento",
+      "latest_version": "1.0.0",
+      "installer_filename": "QuartixSeguimientoSetup.exe",
+      "installer_url": "{{BASE_DOWNLOAD_URL}}/QuartixSeguimientoSetup.exe",
+      "sha256": "0FACB7E1224751502A0C39B1DD89ADF7A16646F992B78113319B103F3055ED5B",
+      "mandatory": false,
+      "release_notes": "Version inicial del instalador.",
+      "silent_args": "/SP- /VERYSILENT /NORESTART",
+      "minimum_supported_version": null
+    },
+    "procedimiento_nominas": {
+      "display_name": "Procedimiento de nominas",
+      "latest_version": "1.0.0",
+      "installer_filename": "Instalador Procedimiento de nominas.exe",
+      "installer_url": "{{BASE_DOWNLOAD_URL}}/Instalador%20Procedimiento%20de%20nominas.exe",
+      "sha256": "6A271FEA4A52742CFE205542171DC98BFC604518AD049EB88A90A89C581AD138",
+      "mandatory": false,
+      "release_notes": "Version inicial del instalador.",
+      "silent_args": "/SP- /VERYSILENT /NORESTART",
+      "minimum_supported_version": null
+    },
+    "script_hermes": {
+      "display_name": "Script HERMES",
+      "latest_version": "1.4",
+      "installer_filename": "Instalador_Script_HERMES.exe",
+      "installer_url": "{{BASE_DOWNLOAD_URL}}/Instalador_Script_HERMES.exe",
+      "sha256": "525CD1B0B1CB0CA0EB777AB39262AA8BF0A3216A4C7147D4429FDB4C526447AB",
+      "mandatory": false,
+      "release_notes": "Version final actualizada de Script HERMES.",
+      "silent_args": "/SP- /VERYSILENT /NORESTART",
+      "minimum_supported_version": null
+    }
+  }
+}
